@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+  <title id="title">Nexvorn</title>
+  <desc id="desc">Android tooling. Systems engineering. Automation.</desc>
+  <rect width="1600" height="480" fill="#0B0F17"/>
+  <path d="M0 479.5H1600" stroke="#263247"/>
+  <g transform="translate(0 6)">
+    <path d="M132 354V136h48l136 151V136h48v218h-48L180 203v151Z" fill="#F5F7FA"/>
+    <path d="M316 108h48v20h-48Z" fill="#4C85FF"/>
+  </g>
+  <path d="M436 134V354" stroke="#273247"/>
+  <text x="504" y="239" fill="#F5F7FA" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="700" letter-spacing="7">NEXVORN</text>
+  <text x="509" y="299" fill="#98A6BC" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="1">Android tooling · Systems engineering · Automation</text>
+  <path d="M1324 0V64H1496V160H1600M1448 480V402H1600" fill="none" stroke="#1D2B43" stroke-width="2"/>
+  <path d="M1496 64V110" stroke="#4C85FF" stroke-width="3"/>
+  <rect x="1491" y="59" width="10" height="10" fill="#4C85FF"/>
+</svg>
